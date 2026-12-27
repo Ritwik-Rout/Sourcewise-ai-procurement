@@ -1,0 +1,17 @@
+# Generated at runtime (database, trained models)
+runtime/
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+# Secrets - never commit
+.env
+*.pem
+.oci/
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
