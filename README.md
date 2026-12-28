@@ -9,7 +9,6 @@
 
 > ⚠️ All companies, suppliers, prices and policies are **synthetic demo data**. This is a portfolio rebuild of a team training project. Hosted on a free plan, so the first visit after inactivity can take about a minute.
 
-docs/screenshots/landing.png
 
 ---
 
