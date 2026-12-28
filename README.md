@@ -2,11 +2,13 @@
 
 > **The cheapest quote is not always the cheapest order.** SourceWise AI checks every supplier quote on the same rules, ranks the real cost, warns about risk, answers policy questions with page citations — and leaves the final decision to a manager.
 
-**Live demo:** https://sourcewise-ai-fran.onrender.com · **Stack:** Python · FastAPI · SQLite · scikit-learn · HTML/CSS/JS
+## 🔗 Live demo: https://sourcewise-ai-fran.onrender.com
+
+**Stack:** Python · FastAPI · SQLite · scikit-learn · HTML/CSS/JS · *Hosted on Render's free plan: the server sleeps when idle, so the first visit can take about a minute.*
 
 > ⚠️ All companies, suppliers, prices and policies in this repository are **synthetic demo data**. This is a portfolio rebuild of a team training project.
 
-![SourceWise AI landing page](docs/screenshots/landing.png)
+docs/screenshots/landing.png
 
 ## The business problem
 
@@ -28,6 +30,8 @@ A manufacturer buys parts from many suppliers through RFQs (requests for quotati
 
 ## Try the demo
 
+Open the https://sourcewise-ai-fran.onrender.com and sign in with any of these accounts:
+
 | Role | Username | Password |
 |---|---|---|
 | Buyer | `buyer.neha` | `Buyer@2026` |
@@ -35,6 +39,8 @@ A manufacturer buys parts from many suppliers through RFQs (requests for quotati
 | Supplier (Malwa Motors) | `supplier.sup104` | `Supplier@2026` |
 
 Suggested path: sign in as the buyer → open **RFQ-260118** → open an assessment → sign in as the Category Manager → decide → ask the chatbot *"What is the status of RFQ-260118?"*
+
+Online API docs: https://sourcewise-ai-fran.onrender.com/docs
 
 ## Architecture
 
@@ -50,7 +56,7 @@ FastAPI  app/main.py
  └─ SQLite           app/db/schema.sql (14 tables, 2 views, 1 trigger), connection.py, repository.py
 ```
 
-## Run locally
+## Run locally (optional, for developers)
 
 ```bash
 python -m venv .venv
@@ -60,7 +66,7 @@ python -m app.bootstrap
 uvicorn app.main:app --reload
 ```
 
-Open http://127.0.0.1:8000. API docs: `/docs`.
+Then open `http://127.0.0.1:8000` on the same computer. This address works only while the app is running locally; everyone else should use the live demo link above.
 
 ## Deploy on Render (free plan)
 
