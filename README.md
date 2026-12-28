@@ -1,3 +1,5 @@
+<img width="1366" height="1054" alt="landing" src="https://github.com/user-attachments/assets/424cb6ae-d801-4ed4-858b-01502e872847" />
+<img width="1366" height="1054" alt="landing" src="https://github.com/user-attachments/assets/22d8fd48-b9b5-4bc4-a985-713b4e3aca3c" />
 # SourceWise AI — Supplier Quotation Evaluation Platform
 
 > **The cheapest quote is not always the cheapest order.**
